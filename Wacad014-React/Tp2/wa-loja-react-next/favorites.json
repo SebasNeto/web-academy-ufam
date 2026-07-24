@@ -1,0 +1,22 @@
+{
+  "favoritos": [
+    {
+      "id": "notebook-3",
+      "fotos": [
+        {
+          "titulo": "notebook-4",
+          "src": "https://ranekapi.origamid.dev/wp-content/uploads/2019/03/notebook-2.jpg"
+        },
+        {
+          "titulo": "smartwatch-3",
+          "src": "https://ranekapi.origamid.dev/wp-content/uploads/2019/03/smartwatch-2.jpg"
+        }
+      ],
+      "nome": "Notebook",
+      "preco": "2300",
+      "descricao": "Gostaria de enfatizar que o início da atividade geral de formação de atitudes pode nos levar a considerar.",
+      "vendido": "false",
+      "usuario_id": "lobo@origamid.com"
+    }
+  ]
+}
