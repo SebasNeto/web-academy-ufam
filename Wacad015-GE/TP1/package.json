@@ -1,0 +1,30 @@
+{
+  "name": "gerenciamento-estado-tp1",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -H 127.0.0.1",
+    "build": "next build",
+    "start": "next start -H 127.0.0.1",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.101.3",
+    "axios": "^1.18.1",
+    "bootstrap": "^5.3.8",
+    "next": "16.2.10",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "react-hook-form": "^7.82.0",
+    "react-toastify": "^11.1.0"
+  },
+  "devDependencies": {
+    "@types/bootstrap": "^5.2.11",
+    "@types/node": "^24.10.4",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "eslint": "^9.39.2",
+    "eslint-config-next": "16.2.10",
+    "typescript": "^5.9.3"
+  }
+}
