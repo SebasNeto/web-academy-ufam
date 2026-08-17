@@ -22,4 +22,6 @@ npm run test:coverage -- --runInBand
 npm run dev
 ```
 
-A aplicação aaadisponível em [http://localhost:3000](http://localhost:3000).
+A aplicação 
+
+disponível em [http://localhost:3000](http://localhost:3000).
